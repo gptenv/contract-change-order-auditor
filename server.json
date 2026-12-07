@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gptenv/contract-change-order-auditor",
+  "title": "Contract Change Order Auditor",
+  "description": "Audit a final contractor invoice against the base contract and approved change orders.",
+  "repository": {
+    "url": "https://github.com/gptenv/contract-change-order-auditor",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://contract-change-order-auditor.defcronyke.workers.dev/mcp"
+    }
+  ]
+}
